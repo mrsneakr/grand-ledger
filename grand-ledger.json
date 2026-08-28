@@ -191,7 +191,26 @@
       "date": "2026-06-06",
       "notes": "Cardmarket",
       "createdAt": 1786993624887
+    },
+    {
+      "id": "mtct24zvq9shg",
+      "name": "DP-11 · Double Pack",
+      "category": "double",
+      "set": "DP-11",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 1,
+      "price": 28,
+      "date": "2026-08-28",
+      "notes": "Sapphire-Cards",
+      "createdAt": 1787912700619
     }
   ],
-  "updatedAt": 1787912290522
+  "updatedAt": 1787912700619
 }
