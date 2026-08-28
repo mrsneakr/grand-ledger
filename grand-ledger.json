@@ -194,9 +194,9 @@
     },
     {
       "id": "mtct24zvq9shg",
-      "name": "DP-11 · Double Pack",
+      "name": "DP11",
       "category": "double",
-      "set": "DP-11",
+      "set": "",
       "cardNumber": "",
       "language": "en",
       "rarity": "",
@@ -212,5 +212,5 @@
       "createdAt": 1787912700619
     }
   ],
-  "updatedAt": 1787912700619
+  "updatedAt": 1787912752740
 }
