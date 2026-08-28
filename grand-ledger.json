@@ -60,25 +60,6 @@
       "createdAt": 1786992760721
     },
     {
-      "id": "msxld4v3yxcpa",
-      "name": "DP11",
-      "category": "double",
-      "set": "",
-      "cardNumber": "",
-      "language": "en",
-      "rarity": "",
-      "version": "standard",
-      "condition": "",
-      "gradeCompany": "",
-      "gradeValue": "",
-      "edition": "unknown",
-      "quantity": 1,
-      "price": 25,
-      "date": "2026-06-26",
-      "notes": "Sapphire Cards",
-      "createdAt": 1786992784095
-    },
-    {
       "id": "msxlf9wykuw8m",
       "name": "TS02 - Sabo",
       "category": "tin",
@@ -212,5 +193,5 @@
       "createdAt": 1786993624887
     }
   ],
-  "updatedAt": 1787787709722
+  "updatedAt": 1787912290522
 }
