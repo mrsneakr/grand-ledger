@@ -210,7 +210,26 @@
       "date": "2026-08-28",
       "notes": "Sapphire-Cards",
       "createdAt": 1787912700619
+    },
+    {
+      "id": "mtct3rk4a8h3j",
+      "name": "DP12",
+      "category": "double",
+      "set": "",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 2,
+      "price": 96,
+      "date": "2026-08-28",
+      "notes": "Sapphire-Cards",
+      "createdAt": 1787912776516
     }
   ],
-  "updatedAt": 1787912752740
+  "updatedAt": 1787912776516
 }
