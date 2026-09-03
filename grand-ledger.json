@@ -229,7 +229,26 @@
       "date": "2026-08-28",
       "notes": "Sapphire-Cards",
       "createdAt": 1787912776516
+    },
+    {
+      "id": "mtljow76aygjm",
+      "name": "Case DP-12",
+      "category": "case",
+      "set": "",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 1,
+      "price": 300,
+      "date": "2026-09-03",
+      "notes": "TF-Robots NL",
+      "createdAt": 1788441161730
     }
   ],
-  "updatedAt": 1787912776516
+  "updatedAt": 1788441161731
 }
