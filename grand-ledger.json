@@ -248,7 +248,26 @@
       "date": "2026-09-03",
       "notes": "TF-Robots NL",
       "createdAt": 1788441161730
+    },
+    {
+      "id": "mtu6cryhjwb6d",
+      "name": "DP12",
+      "category": "double",
+      "set": "",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 2,
+      "price": 70,
+      "date": "2026-09-09",
+      "notes": "Comic Planet",
+      "createdAt": 1788962956937
     }
   ],
-  "updatedAt": 1788441161731
+  "updatedAt": 1788962956937
 }
