@@ -286,7 +286,26 @@
       "date": "2026-10-07",
       "notes": "OP17",
       "createdAt": 1791386664936
+    },
+    {
+      "id": "mv9p3otkx7aqn",
+      "name": "Display",
+      "category": "display",
+      "set": "",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 1,
+      "price": 233,
+      "date": "2026-10-15",
+      "notes": "OP17 - Dragoncard",
+      "createdAt": 1792078220648
     }
   ],
-  "updatedAt": 1791386664936
+  "updatedAt": 1792078220648
 }
