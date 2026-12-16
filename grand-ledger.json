@@ -619,7 +619,31 @@
       "notes": "GamerzParadize NL",
       "createdAt": 1796057040292,
       "sales": []
+    },
+    {
+      "id": "mxpdbrpno1b5o",
+      "name": "OP-17 Booster Display",
+      "origName": "",
+      "nv": 2,
+      "category": "booster_display",
+      "productName": "",
+      "imageUrl": "",
+      "set": "OP-17",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 1,
+      "price": 210,
+      "date": "2026-12-15",
+      "notes": "Mayener Fantasyland",
+      "createdAt": 1797379465739,
+      "sales": []
     }
   ],
-  "updatedAt": 1796815107462
+  "updatedAt": 1797379465740
 }
