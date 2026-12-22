@@ -667,7 +667,31 @@
       "notes": "Dragoncard",
       "createdAt": 1797976427966,
       "sales": []
+    },
+    {
+      "id": "mxz8r79x3ssy7",
+      "name": "EB-05 Booster Display",
+      "origName": "",
+      "nv": 2,
+      "category": "booster_display",
+      "productName": "",
+      "imageUrl": "",
+      "set": "EB-05",
+      "cardNumber": "",
+      "language": "en",
+      "rarity": "",
+      "version": "standard",
+      "condition": "",
+      "gradeCompany": "",
+      "gradeValue": "",
+      "edition": "unknown",
+      "quantity": 1,
+      "price": 160,
+      "date": "2026-12-16",
+      "notes": "Dragoncard",
+      "createdAt": 1797976449429,
+      "sales": []
     }
   ],
-  "updatedAt": 1797976427966
+  "updatedAt": 1797976449429
 }
