@@ -618,7 +618,16 @@
       "date": "2026-11-27",
       "notes": "GamerzParadize NL",
       "createdAt": 1796057040292,
-      "sales": []
+      "sales": [
+        {
+          "id": "mybmmekej4iq5",
+          "qty": 1,
+          "price": 45,
+          "fees": 0,
+          "date": "2026-12-31",
+          "note": "Kleinanzeigen"
+        }
+      ]
     },
     {
       "id": "mxz8qqpq5hiu4",
@@ -669,5 +678,5 @@
       "sales": []
     }
   ],
-  "updatedAt": 1797976489398
+  "updatedAt": 1798725334335
 }
